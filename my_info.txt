@@ -1,0 +1,55 @@
+Faisal Khan
+Lahore, Punjab • fk8126674@gmail.com • linkedin.com/in/faisal-khan-5875572a0
+AI Engineer & Python Developer
+Summary
+AI Engineer and Python Developer with hands-on experience building LLM-based
+applications, RAG pipelines, and backend systems. Currently pursuing a BS in Artificial
+Intelligence at Information Technology University, with a focus on practical deployment of
+AI systems including offline conversational agents, automation pipelines, and cloud-
+deployed ML models (AWS Lambda, ECR, EC2). Seeking opportunities to apply experience
+in AI/ML engineering, backend development, and system architecture to deliver scalable,
+production-ready solutions.
+Work Experience
+Backend Developer (Intern) /2025 – Present
+MetaViz Pro, Lahore, Punjab
+•Developed and maintained backend services for AI-driven web and mobile
+applications supporting client SEO, branding, and digital scaling initiatives.
+•Collaborated with cross-functional teams to integrate backend logic with frontend
+and AI-powered features.
+•Contributed to project workflows in a fast-paced agency environment serving
+multiple client products.
+Education
+Bachelor of Science in Artificial Intelligence /2023 – 12/2027
+Information Technology University, Lahore
+Certifications
+•Anthropic — Claude API/Development Certification, 01/2026
+verify.skilljar.com/c/qztjbsdypnsg
+•Anthropic — Claude API/Development Certification, 01/2026
+verify.skilljar.com/c/vwmxaq2xjqbgProjects
+Offline Personal AI Assistant /2026
+•Designed and built a fully offline conversational AI assistant using Python,
+PostgreSQL, and Ollama for local LLM inference.
+•Implemented persistent user profiles, multi-session chat history, and a CLI-based
+interface, with structured database design across multiple tables for session and
+message management.
+EduMaster Pro — School Management System /2026
+•Architected a full-stack school management platform enabling administrators,
+teachers, and parents to manage academic operations through real-time data
+synchronization.
+•Implemented automated attendance tracking, fee management, and WhatsApp-
+based notification system to streamline communication.
+Leadership & Volunteering
+Event Coordinator, Google Developer Group /2025 – 08/2025
+Information Technology University, Lahore
+•Organized and led a university-wide hackathon with approximately 400
+participants across three competitive tracks: Software Development, Web
+Development, and Robotics.
+•Managed end-to-end event logistics, team coordination, and execution of all
+technical modules.
+Skills
+Programming & ML: Python, NumPy, Pandas, scikit-learn
+AI/ML: LLMs, RAG (Retrieval-Augmented Generation), Prompt Engineering
+Databases: PostgreSQL, Database Management
+Cloud & Deployment: AWS Lambda, ECR, EC2
+Project Management: Scrum, Agile Methodologies
+

@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+/* Define the Sapphire Color Palette (Global defaults) */
+:root {
+  --sapphire: #0F52BA;
+  /* Classic Sapphire Blue */
+  --sapphire-light: #3b7ad9;
+  /* Lighter shade for hovers/accents */
+  --sapphire-dark: #083477;
+  /* Darker shade for backgrounds/depth */
+
+  /* Fallback variable for logo if components look for it */
+  --logo-color: var(--sapphire);
+}
+
+/* Ensure interactive elements inherit theme cursor from parent */
+a,
+button,
+[role="button"],
+input,
+textarea,
+select {
+  cursor: inherit;
+}
+
+/* Catppuccin Latte (Light Mode - Claude-like Off-White + Purple/Pink Accents) */
+[data-theme="latte"] {
+  /* Less Creamy Backgrounds (Claude-inspired soft off-white/gray) */
+  --base: #faf9f6;
+  /* Crisp warm off-white */
+  --mantle: #f2f1ec;
+  /* Soft muted gray-white */
+  --crust: #e9e7e0;
+  /* Deeper structural border */
+
+  /* Neutral/Cooler UI Surfaces */
+  --surface0: #dfddd4;
+  --surface1: #d3d0c6;
+  --surface2: #c5c2b7;
+  --overlay0: #a8a599;
+  --overlay1: #8d8a7d;
+  --overlay2: #737063;
+
+  /* Deep Purple and Pink Text */
+  --text: #401034;
+  /* Deep Royal Dark Purple */
+  --subtext1: #661f55;
+  /* Rich Berry Pink-Purple */
+  --subtext0: #8c3577;
+  /* Muted Orchid Pink */
+
+  /* Warm Accents (Originals Kept) */
+  --rosewater: #dc8a78;
+  --flamingo: #dd7878;
+  --pink: #ea76cb;
+  --mauve: #8839ef;
+  --red: #d20f39;
+  --maroon: #e64553;
+  --peach: #fe640b;
+  --yellow: #df8e1d;
+  --green: #40a02b;
+
+  /* NO BLUES: Replaced with Pink/Purple variations */
+  --teal: #d966a5;
+  /* Soft berry pink */
+  --sky: #e082c0;
+  /* Bright pastel pink */
+  --sapphire: #c966ba;
+  /* Medium magenta */
+  --blue: #b545a6;
+  /* Deep rich magenta/purple */
+  --lavender: #a752bc;
+  /* Amethyst purple */
+}
+
+/* Catppuccin Mocha */
+[data-theme="mocha"] {
+  /* ORIGINAL Catppuccin Mocha Backgrounds (Unchanged) */
+  --base: #1e1e2e;
+  --mantle: #181825;
+  --crust: #11111b;
+  --surface0: #313244;
+  --surface1: #45475a;
+  --surface2: #585b70;
+  --overlay0: #6c7086;
+  --overlay1: #7f849c;
+  --overlay2: #9399b2;
+
+  /* NEW: Pinkish Text Shades */
+  --text: #fce1f2;
+  /* Bright Pink-Tinted White (High Contrast) */
+  --subtext1: #f9bce4;
+  /* Soft Pastel Pink */
+  --subtext0: #e59bc9;
+  /* Muted Rose Pink */
+
+  /* Original Mocha Accents */
+  --rosewater: #f5e0dc;
+  --flamingo: #f2cdcd;
+  --pink: #f5c2e7;
+  --mauve: #cba6f7;
+  --red: #f38ba8;
+  --maroon: #eba0ac;
+  --peach: #fab387;
+  --yellow: #f9e2af;
+  --green: #a6e3a1;
+  --teal: #94e2d5;
+  --sky: #89dceb;
+  --sapphire: #74c7ec;
+  --blue: #89b4fa;
+  --lavender: #b4befe;
+}
+
+body {
+  background-color: var(--base);
+  color: var(--text);
+  transition: background-color 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+    color 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
